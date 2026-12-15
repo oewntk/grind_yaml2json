@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 
 #
 # Copyright (c) 2024. Bernard Bou.
@@ -16,13 +16,7 @@ fi
 
 # C O L O R S
 
-R='\u001b[31m'
-G='\u001b[32m'
-B='\u001b[34m'
-Y='\u001b[33m'
-M='\u001b[35m'
-C='\u001b[36m'
-Z='\u001b[0m'
+source define_colors.sh
 
 # I N
 

@@ -22,7 +22,7 @@ OUTFILE="$3"
 if [ -z "$3" ]; then
 	OUTFILE=json/oewn.json
 fi
-mkdir -p $(dirname "${OUTDIR}")
+mkdir -p "$(dirname "${OUTDIR}")"
 echo "OUT:   ${OUTFILE}" 1>&2;
 
 opts="-pretty"
@@ -33,7 +33,7 @@ if [ ! -e "${jar}" ]; then
     echo "Non existing uber jar" >&2
     exit 1
     fi
-  ln -s "target/${jar}"
+  ln -s "target/${jar}" .
   fi
 if [ ! -e "${jar}" ]; then
   echo "Non existing uber jar" >&2
